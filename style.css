@@ -1,0 +1,312 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1F1F1F;
+  height: 100vh;
+  overflow: hidden; 
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+.main-box {
+  height: 30rem;
+  width: 26rem;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background: rgba(255, 255, 255, 0.1); /* soft glass effect */
+  border-radius: 12px;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.main-box:hover {
+  transform: translate(-50%, -50%) scale(1.02);
+  box-shadow: 0 10px 30px rgba(0, 255, 0, 0.2);
+}
+
+/* 🏷️ Heading Section */
+.heading {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#h-text {
+  color: #f4eac7;
+  font-family: "Baskervville", serif;
+  font-style: italic;
+  font-size: 46px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(244, 234, 199, 0.4);
+}
+
+/* ✏️ Input Title */
+#title-h {
+  font-size: 22px;
+  margin: 25px 0 10px 10px;
+  font-family: 'Outfit', sans-serif;
+  color: #E2E2E2;
+}
+
+/* 🧊 Input Field */
+#title {
+  width: 22rem;
+  height: 45px;
+  padding: 0 14px;
+  font-family: 'Baskervville', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 16px;
+  color: #222;
+
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#title:focus {
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+#title::placeholder {
+  font-family: 'Poppins', sans-serif;
+  font-style: italic;
+  color: rgba(60, 60, 60, 0.7);
+  letter-spacing: 0.5px;
+}
+
+/* 🗒️ Textarea */
+#details {
+  width: 22rem;
+  height: 12rem;
+  margin-top: 1rem;
+  padding: 12px 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  color: #222;
+
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  resize: none;
+  outline: none;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+
+#details:focus {
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 16px rgba(255, 255, 255, 0.25);
+}
+
+#details::placeholder {
+  font-family: 'Poppins', sans-serif;
+  font-style: italic;
+  color: rgba(60, 60, 60, 0.6);
+  letter-spacing: 0.5px;
+}
+
+/* 💚 Button */
+#btn {
+  margin-top: 2.5rem;
+  padding: 10px 50px;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #fff;
+
+  background: linear-gradient(135deg, #00a86b, #5cffb6);
+  border: none;
+  border-radius: 40px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0, 255, 128, 0.35);
+
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+/* ✨ Hover Shine */
+#btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+
+#btn:hover::before {
+  left: 130%;
+}
+
+#btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 255, 128, 0.4);
+}
+
+#btn:active {
+  transform: scale(0.96);
+  box-shadow: 0 0 10px rgba(0, 255, 128, 0.3);
+}
+#first-page{
+  display: block;
+}
+#second-page {
+  padding: 2rem 4rem;
+  height: 100vh;
+  overflow-y: auto;
+  background-color: #1F1F1F;
+  display: none;
+}
+#new-note {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: 12px 20px;
+  font: 600 16px 'Poppins', sans-serif;
+  color: #000000;
+  background: linear-gradient(135deg, #1fe879, #02f55f);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(22,178,74,0.2);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+#new-note i {
+  font-size: 18px;
+  background: rgba(151, 178, 161, 0.2);
+  padding: 6px;
+  border-radius: 8px;
+  color: #222;
+}
+
+#new-note:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 24px rgba(22,178,74,0.25);
+}
+
+#new-note:active {
+  transform: scale(.98);
+}
+
+#new-note:focus-visible {
+  outline: 2px solid rgba(22,178,74,0.4);
+  outline-offset: 3px;
+}
+
+
+.saved-heading {
+  color: #f6f4ed;
+  font-family: "Outfit", sans-serif;
+  font-size: 46px;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
+}
+
+/* 📦 Container for all saved notes */
+#saved-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 250px);
+  gap: 5rem; /* balanced gap */
+  justify-content: start;  /* align the whole grid to the left */
+  justify-items: start;    /* align each note box to the left */
+  padding: 3rem 2rem 5rem;
+}
+
+/* 🧠 Each note box */
+.note-box {
+  width: 100%;
+  max-width: 18rem;
+  min-height: 16rem;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  border: none;
+  color: #222;
+  overflow-wrap: break-word;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+/* Randomized background colors (pastel tones) */
+.note-box:nth-child(6n+1) { background-color: #FEC971; } /* yellow */
+.note-box:nth-child(6n+2) { background-color: #FFD670; } /* light orange */
+.note-box:nth-child(6n+3) { background-color: #A7F0BA; } /* mint */
+.note-box:nth-child(6n+4) { background-color: #9AE1E2; } /* teal */
+.note-box:nth-child(6n+5) { background-color: #D8B4F8; } /* purple */
+.note-box:nth-child(6n+6) { background-color: #FCA3B7; } /* pink */
+
+/* Hover effect */
+.note-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.15);
+}
+
+/* 🏷️ Note title */
+.note-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.6rem;
+  font-family: "Outfit", sans-serif;
+}
+
+/* ✏️ Note text */
+.note-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🗑️ Delete button */
+.delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  color: #333;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+  color: #ff3c3c;
+}
